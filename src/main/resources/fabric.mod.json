@@ -1,0 +1,27 @@
+{
+ "schemaVersion": 1,
+ "id": "spawncraft",
+ "version": "${version}",
+ "name": "SpawnCraft",
+ "description": "Adds the Mob Maker enchantment: spawn egg drops, spawner crafting, spawner pickup with Silk Touch and a librarian trade.",
+ "authors": [
+  "biochemtechcoder"
+ ],
+ "license": "MIT",
+ "icon": "assets/spawncraft/icon.png",
+ "environment": "*",
+ "entrypoints": {
+  "main": [
+   "com.biochemtechcoder.spawncraft.SpawnCraft"
+  ],
+  "client": [
+   "com.biochemtechcoder.spawncraft.client.SpawnCraftClient"
+  ]
+ },
+ "depends": {
+  "fabricloader": ">=0.19.5",
+  "minecraft": "~26.3",
+  "java": ">=25",
+  "fabric-api": "*"
+ }
+}

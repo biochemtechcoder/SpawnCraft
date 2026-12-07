@@ -1,0 +1,20 @@
+{
+  "additional_wants": {
+    "id": "minecraft:book"
+  },
+  "gives": {
+    "id": "minecraft:enchanted_book",
+    "components": {
+      "minecraft:stored_enchantments": {
+        "spawncraft:mob_maker": 1
+      }
+    }
+  },
+  "max_uses": 3,
+  "reputation_discount": 0.05,
+  "wants": {
+    "count": 50,
+    "id": "minecraft:emerald"
+  },
+  "xp": 30
+}
