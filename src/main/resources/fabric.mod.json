@@ -7,6 +7,11 @@
  "authors": [
   "biochemtechcoder"
  ],
+ "contact": {
+  "homepage": "https://github.com/biochemtechcoder/SpawnCraft",
+  "sources": "https://github.com/biochemtechcoder/SpawnCraft",
+  "issues": "https://github.com/biochemtechcoder/SpawnCraft/issues"
+ },
  "license": "MIT",
  "icon": "assets/spawncraft/icon.png",
  "environment": "*",
